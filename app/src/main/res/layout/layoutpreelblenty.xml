@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#fff">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Station"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editChangeStation"
+        android:hint=""
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:editable="false"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chainage"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editChange"
+        android:hint="0"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BS"
+        android:visibility="gone"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/edittextbs"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="10dp"
+        android:editable="false"
+        android:visibility="gone"
+        android:background="@drawable/spinner_background"
+        android:spinnerMode="dialog" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IS"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editls"
+        android:hint=""
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FS"
+        android:visibility="gone"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+
+    <EditText
+        android:id="@+id/editfs"
+        android:hint=""
+        android:visibility="gone"
+       android:editable="false"
+        android:layout_width="match_parent"
+        android:layout_marginTop="5dp"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HI"
+        android:visibility="gone"
+        android:editable="false"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/edittexthi"
+        android:hint=""
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:editable="false"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RL"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/edittextrl"
+        android:hint=""
+        android:layout_width="match_parent"
+        android:editable="false"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remarks"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editremarks"
+        android:hint=""
+        android:layout_width="match_parent"
+
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+
+
+    <ImageButton
+        android:id="@+id/btnDeleteLand"
+        android:src="@android:drawable/ic_delete"
+        android:background="@android:color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_height="wrap_content" />
+</LinearLayout>

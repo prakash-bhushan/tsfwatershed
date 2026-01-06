@@ -1,0 +1,122 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="5dp">
+    <TextView
+        android:id="@+id/tvsector"
+        android:text="Allied Sector"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <Spinner
+        android:id="@+id/spAlliedSector"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_weight="1" />
+    <TextView
+
+        android:text="Annual Production"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etAnnualProduction"
+        android:hint="e.g. 500"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"  />
+    <TextView
+
+        android:text="Unit of Measurement"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etUnit"
+        android:hint="e.g. Liters, Kg"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"  />
+    <TextView
+
+        android:text="Market Rate (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etMarketRate"
+        android:hint="e.g. 40.5"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"  />
+    <TextView
+
+        android:text="Total Income (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etTotalIncome"
+        android:hint="e.g. 2000"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Annual Expenditure (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/etExpenditure"
+        android:hint="e.g. 5000"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Net Income (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etNetIncome"
+        android:hint="Net Income"
+        android:enabled="false"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"  />
+
+    <ImageButton
+        android:id="@+id/btnRemove"
+        android:src="@android:drawable/ic_delete"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+</LinearLayout>
+

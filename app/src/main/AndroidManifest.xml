@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tatasteel.tsfwatershed"
+    tools:ignore="CoarseFineLocation">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Tsfwatershed"
+        tools:targetApi="31">
+        <activity
+            android:name=".prelabel.Prelablehome"
+            android:exported="false" />
+        <activity
+            android:name=".Postlabelmain.Postlabelhome"
+            android:exported="false" />
+        <activity
+            android:name=".Agribaseline.Agribaselinehome"
+            android:exported="false" />
+        <activity
+            android:name=".baseline.baselinehome"
+            android:exported="false" />
+        <activity
+            android:name=".Postlabel.postreport"
+            android:exported="false" />
+        <activity
+            android:name=".Postlabel.Addpostlabelbenf"
+            android:exported="false" />
+        <activity
+            android:name=".Postlabel.Listofpostlabelbenf"
+            android:exported="false" />
+        <activity
+            android:name=".Prelabeltsf.Syncbenfdetails"
+            android:exported="false" />
+        <activity
+            android:name=".agridetail.Viewandupdateagridetail"
+            android:exported="false" />
+        <activity
+            android:name=".Prelabeltsf.Addbenfdetails"
+            android:exported="false" />
+        <activity
+            android:name=".Prelabeltsf.Listofuploadedbenf"
+            android:exported="false" />
+        <activity
+            android:name=".watersheduserform.Viewofflinedata"
+            android:exported="false" />
+        <activity
+            android:name=".agridetail.addagridetils"
+            android:exported="false" />
+        <activity
+            android:name=".Viewanduploaddatawatersheduser.Viewaddmemberdetialwithagridetilas"
+            android:exported="false" />
+        <activity
+            android:name=".agridetail.agridetail"
+            android:exported="false" />
+        <activity
+            android:name=".Viewanduploaddatawatersheduser.Uploadbenfdetail"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".watersheduserform.Addfielddatacollectionbyemployee"
+            android:exported="false" />
+        <activity
+            android:name=".Home.Homedashbord"
+            android:exported="false"
+            android:label="@string/title_activity_homedashbord"
+            android:theme="@style/Theme.Tsfwatershed.NoActionBar" />
+        <activity
+            android:name=".Usermanagement.Userlogin"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,113 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="5dp">
+    <TextView
+        android:id="@+id/tvScore"
+        android:text="Name of Livestock"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <Spinner
+        android:id="@+id/spLivestockName"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_weight="1" />
+
+    <TextView
+
+        android:text="Number"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <EditText
+        android:id="@+id/etNumber"
+        android:hint="Number"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+    <TextView
+
+        android:text="Purpose of Rearing"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <EditText
+        android:id="@+id/etPurpose"
+        android:hint="e.g. Milk,Meat"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Total Income (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <EditText
+        android:id="@+id/etTotalIncome"
+        android:hint="Total Income (₹)"
+        android:layout_weight="1" android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:inputType="numberDecimal"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Cost of Rearing (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etCost"
+        android:hint="Cost of Rearing (₹)"
+        android:inputType="numberDecimal"
+        android:layout_weight="1"  android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Net Income (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <EditText
+        android:id="@+id/etNetIncome"
+        android:hint="Net Income (₹)"
+        android:enabled="false"
+        android:layout_weight="1"   android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <ImageButton
+        android:id="@+id/btnRemove"
+        android:src="@android:drawable/ic_delete"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless" />
+</LinearLayout>

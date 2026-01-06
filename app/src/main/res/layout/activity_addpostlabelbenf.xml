@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+   >
+
+    <!-- Header -->
+    <include
+        android:id="@+id/header"
+        layout="@layout/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true" />
+
+    <!-- Footer -->
+    <include
+        android:id="@+id/footer"
+        layout="@layout/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" />
+
+    <!-- Main Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header"
+        android:layout_above="@id/footer"
+        android:fillViewport="true"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:text="Water Harvesting Structure - Post Level"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#3F51B5"
+                android:gravity="center"
+                android:paddingBottom="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Beneficiary Card -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:background="@drawable/edittext_backgroundheader"
+                android:layout_marginBottom="16dp"
+                android:elevation="2dp">
+
+                <TextView   android:id="@+id/tvBeneficiaryName" android:text="Beneficiary Name" style="@style/cardText" />
+                <TextView android:id="@+id/tvDimensions" android:text="Dimensions (L×W×D)" style="@style/cardText" />
+                <TextView android:text="Village" style="@style/cardText"   android:id="@+id/tvVillage"/>
+                <TextView android:text="Panchayat" style="@style/cardText"  android:id="@+id/tvPanchayat" />
+                <TextView android:text="Block" style="@style/cardText"  android:id="@+id/tvBlock" />
+                <TextView android:text="District" style="@style/cardText" android:id="@+id/tvDistrict"  />
+                <TextView android:text="Project Type" style="@style/cardText" android:id="@+id/tvProjectType"/>
+            </LinearLayout>
+
+            <!-- Plot No & Dates -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:text="Plot No" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/PlotNo"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:inputType="text"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+
+                <TextView android:text="Pre Label Measurement Date" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/etMeasurementDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:hint="dd-mm-yyyy"
+                    android:focusable="false"
+                    android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+
+                <TextView android:text="Post Label Measurement Date" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/postetMeasurementDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:hint="dd-mm-yyyy"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+            </LinearLayout>
+
+            <!-- Pre Label GPS -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:text="Pre Label" style="@style/cardText" />
+
+                <TextView android:text="Latitude" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/etLatitude"
+                    android:hint="Latitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+
+                <TextView android:text="Longitude" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/etLongitude"
+                    android:hint="Longitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+            </LinearLayout>
+
+            <!-- Post Label GPS -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView android:text="Post Label" style="@style/cardText" />
+
+                <TextView android:text="Latitude" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/etLatitudepost"
+                    android:hint="Latitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+
+                <TextView android:text="Longitude" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/etLongitudepost"
+                    android:hint="Longitude"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/edittext_background"
+                    android:padding="12dp" />
+
+                <Button
+                    android:id="@+id/btngeotagimage"
+                    android:text="Add GPS Location"
+                    android:layout_width="wrap_content"
+                    android:layout_height="45dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+
+            <!-- Pond Dimensions -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:text="Pond Dimension (Post Label)"
+                    style="@style/cardText"
+                    android:textStyle="bold" />
+
+                <TextView android:text="Length (m)" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/edittext_length"
+                    android:hint="e.g. 10.5"
+                    android:inputType="numberDecimal"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/spinner_background" />
+
+                <TextView android:text="Width (m)" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/edittext_width"
+                    android:hint="e.g. 10"
+                    android:inputType="numberDecimal"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/spinner_background" />
+
+                <TextView android:text="Depth/Height (m)" style="@style/cardText" />
+                <EditText
+                    android:id="@+id/edittext_depth"
+                    android:hint="e.g. 10.5"
+                    android:inputType="numberDecimal"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:background="@drawable/spinner_background" />
+            </LinearLayout>
+
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#FFFFFF"
+                android:padding="8dp">
+
+                <LinearLayout
+                    android:id="@+id/container"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- Header Row -->
+                    <TableLayout
+                        android:id="@+id/tableHeader"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:stretchColumns="*"
+                        android:background="#587D9D"
+                        android:padding="5dp">
+
+                        <TableRow
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+
+                                android:text="STATION"
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:padding="5dp"
+                                android:layout_height="40dp"
+                                android:layout_weight="1"/>
+
+                            <TextView
+
+                                android:text="B.S."
+                                android:textStyle="bold"
+                                android:layout_height="40dp"
+                                android:padding="5dp"
+                                android:textSize="16sp"
+                                android:layout_weight="1"/>
+
+<!--                            <TextView-->
+
+<!--                                android:text="I.S."-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:textSize="16sp"-->
+<!--                                android:padding="5dp"-->
+<!--                                android:layout_weight="1"/>-->
+
+<!--                            <TextView-->
+
+<!--                                android:text="F.S."-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:padding="5dp"-->
+<!--                                android:textSize="16sp"-->
+<!--                                android:layout_weight="1"/>-->
+
+                            <TextView
+
+                                android:text="H.I."
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:textSize="16sp"
+                                android:layout_height="40dp"
+                                android:layout_weight="1"/>
+
+                            <TextView
+
+                                android:text="R.L."
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:padding="5dp"
+                                android:layout_height="40dp"
+                                android:layout_weight="1"/>
+
+                            <TextView
+
+                                android:text="REMARKS"
+                                android:layout_height="40dp"
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:textSize="16sp"
+                                android:layout_weight="1"/>
+                        </TableRow>
+
+
+                        <TableRow
+                            android:layout_width="match_parent"
+                            android:background="#FFFF"
+                            android:layout_height="60dp">
+
+                            <EditText
+                                android:id="@+id/tvStationHeader"
+                                android:text="TBM"
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:textSize="16sp"
+                                android:editable="false"
+                                android:layout_height="40dp"
+                                android:layout_weight="1"/>
+
+                            <EditText
+                                android:id="@+id/tvBSHeader"
+                                android:hint="B.S."
+                                android:textStyle="bold"
+                                android:layout_height="40dp"
+                                android:layout_width="100dp"
+                                android:padding="5dp"
+                                android:textSize="16sp"
+                                android:inputType="numberDecimal"
+                                android:layout_weight="1"/>
+
+                            <EditText
+                                android:id="@+id/tvISHeader"
+                                android:hint="I.S."
+                                android:layout_height="40dp"
+                                android:textStyle="bold"
+                                android:editable="false"
+                                android:textSize="16sp"
+                                android:visibility="gone"
+                                android:padding="5dp"
+                                android:layout_weight="1"/>
+
+                            <EditText
+                                android:id="@+id/tvFSHeader"
+                                android:hint="F.S."
+                                android:layout_height="40dp"
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:editable="false"
+                                android:visibility="gone"
+                                android:textSize="16sp"
+                                android:layout_weight="1"/>
+
+                            <EditText
+                                android:id="@+id/tvHIHeader"
+                                android:hint="H.I."
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:layout_height="40dp"
+                                android:layout_width="100dp"
+                                android:inputType="numberDecimal"
+                                android:textSize="16sp"
+                                android:layout_weight="1"/>
+
+                            <EditText
+                                android:id="@+id/tvRLHeader"
+                                android:hint="R.L."
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:layout_height="40dp"
+                                android:layout_width="100dp"
+                                android:textSize="16sp"
+                                android:inputType="numberDecimal"
+                                android:layout_weight="1"/>
+
+                            <EditText
+                                android:id="@+id/tvRemarksHeader"
+                                android:hint="Remarks"
+                                android:layout_height="40dp"
+                                android:textStyle="bold"
+                                android:padding="5dp"
+                                android:textSize="16sp"
+                                android:layout_weight="1"/>
+                        </TableRow>
+
+                    </TableLayout>
+
+                    <!-- Layers container -->
+
+                    <LinearLayout
+                        android:id="@+id/layersContainer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="8dp"/>
+
+                    <!-- Control Buttons -->
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp">
+
+                        <Button
+                            android:id="@+id/btnAddLayer"
+                            android:text="Add Layer"
+                            android:layout_margin="5dp"
+                            android:layout_height="40dp"
+                            android:layout_width="wrap_content"
+                            android:backgroundTint="#3498DB"
+                            android:textColor="#fff"/>
+
+                        <Button
+                            android:id="@+id/btnAddRow"
+                            android:text="Add Rows"
+                            android:layout_height="40dp"
+                            android:layout_width="wrap_content"
+                            android:layout_margin="5dp"
+                            android:backgroundTint="#4CAF50"
+                            android:textColor="#fff"/>
+
+                        <Button
+                            android:id="@+id/btnRemoveLayer"
+                            android:text="Remove Layer"
+                            android:layout_height="40dp"
+                            android:layout_width="wrap_content"
+                            android:layout_margin="5dp"
+                            android:backgroundTint="#E74C3C"
+                            android:textColor="#fff"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:text="Upload Post Work Photographs"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#3F51B5"
+                    android:gravity="center"
+                    android:layout_marginBottom="8dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    android:id="@+id/photoGrid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:orientation="vertical"
+                    android:useDefaultMargins="true">
+                    <include layout="@layout/photo_upload_row" android:id="@+id/row_earth"/>
+                    <include layout="@layout/photo_upload_row" android:id="@+id/row_inlet"/>
+                    <include layout="@layout/photo_upload_row" android:id="@+id/row_masonry_in"/>
+                    <include layout="@layout/photo_upload_row" android:id="@+id/row_masonry_out"/>
+                    <include layout="@layout/photo_upload_row" android:id="@+id/row_display"/>
+
+                </LinearLayout>
+            </LinearLayout>
+            </ScrollView>
+
+            <!-- Buttons -->
+            <Button
+                android:id="@+id/btnsave"
+                android:text="Save"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#086CBF"
+                android:textColor="#fff"
+                android:layout_marginTop="10dp" />
+
+            <Button
+                android:id="@+id/btnclose"
+                android:text="Close"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#93D7F4"
+                android:textColor="#000"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="16dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

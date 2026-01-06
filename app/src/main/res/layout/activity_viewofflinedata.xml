@@ -1,0 +1,1125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#fff">
+    <include
+        android:id="@+id/header"
+        layout="@layout/header"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        />
+    <include
+        android:id="@+id/footer"
+        layout="@layout/footer"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" />
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:layout_below="@+id/header"
+        android:layout_above="@+id/footer"
+        android:background="#F5F7FA">
+
+        <!-- main content here -->
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_marginTop="5dp"
+            android:layout_height="wrap_content">
+
+            <!-- Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="2dp">
+
+                <!-- Heading: Baseline -->
+                <TextView
+                    android:id="@+id/textBaseline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Baseline"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:paddingBottom="3dp" />
+
+                <!-- Subheading: ADD - Beneficiary -->
+                <TextView
+                    android:id="@+id/textAddBeneficiary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="View ADD - Beneficiary"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#3F51B5"
+                    android:paddingBottom="3dp" />
+
+            </LinearLayout>
+            <!--        <androidx.viewpager2.widget.ViewPager2-->
+            <!--            android:id="@+id/viewPager"-->
+            <!--            android:layout_width="match_parent"-->
+            <!--            android:layout_height="match_parent" />-->
+
+
+            <!-- Section Header -->
+            <TextView
+                android:id="@+id/section_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Table no. 1.1 - Farmer Profile"
+                android:background="#3498db"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textStyle="bold" />
+            <!-- Project Name -->
+            <TextView
+                android:id="@+id/textViewProjectLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Project Name:*"
+                android:layout_marginTop="5dp"
+                />
+            <Spinner
+                android:id="@+id/spinner_project"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp"/>
+            <!-- TSF Unit -->
+            <TextView
+                android:id="@+id/textViewUnitLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name of TSF Operational Area/Unit:*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/spinner_unit"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp" />
+            <!-- State Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="State Name:*"
+                android:id="@+id/textViewStateLabel"
+                android:layout_marginTop="5dp"
+                />
+            <Spinner
+                android:id="@+id/spinner_state"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp" />
+            <!-- Date of Survey -->
+            <TextView
+                android:id="@+id/textViewDateLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date of Survey:*"
+                android:layout_marginTop="5dp"/>
+            <EditText
+                android:id="@+id/edittext_date"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="dd-mm-yyyy"
+                android:focusable="false"
+                android:inputType="none"
+                android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"/>
+            <!-- State Name -->
+            <TextView
+                android:id="@+id/textbline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Year of Baseline Survey:*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/year_baseline"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp" />
+            <TextView
+                android:id="@+id/textdist"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="District Name:*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/dstrict"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp" />
+            <TextView
+                android:id="@+id/textblock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Block Name:*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/block"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp" />
+            <TextView
+                android:id="@+id/textpunchayat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panchayat Name:*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/punchayat"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:layout_marginTop="5dp"
+                android:padding="8dp" />
+            <TextView
+                android:id="@+id/textvilllage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Village Name:*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/village"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:padding="8dp"
+                android:layout_marginTop="5dp"/>
+            <TextView
+                android:id="@+id/textprojecttype"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WHS(Project Type):*"
+                android:layout_marginTop="5dp" />
+            <Spinner
+                android:id="@+id/projecttype"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:background="@drawable/spinner_background"
+                android:padding="8dp"
+                android:layout_marginTop="5dp"/>
+            <TextView
+                android:id="@+id/textNameofRespondent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name of Respondent:*"
+                android:layout_marginTop="5dp"/>
+            <EditText
+                android:id="@+id/edittextnameofrespondent"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:hint="Enter Name of Respondent"
+                android:focusable="true"
+                android:clickable="true"
+                android:inputType="textPersonName"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/spinner_background" />
+            <TextView
+                android:id="@+id/textMobilenumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mobile number:*"
+                android:layout_marginTop="5dp" />
+            <EditText
+                android:id="@+id/edittextmobilenumber"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:hint="Enter Mobile number"
+                android:layout_marginTop="5dp"
+                android:maxLength ="10"
+                android:inputType="number"
+                android:background="@drawable/spinner_background" />
+            <TextView
+                android:id="@+id/textMobilenumberalternet"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alternate Mobile Number:"
+                android:textStyle="bold"
+                android:layout_marginTop="5dp" />
+            <EditText
+                android:id="@+id/edittextmobilenumberalertmobileno"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:hint="Enter Mobile number"
+                android:layout_marginTop="5dp"
+                android:maxLength ="10"
+                android:inputType="number"
+                android:background="@drawable/spinner_background" />
+            <TextView
+                android:id="@+id/textRespondentPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Upload Respondent Photo:*"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:background="#2b6db9"
+                android:textColor="#fff"
+                android:layout_marginTop="10dp"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="5dp"
+                android:padding="8dp">
+                <Button
+                    android:id="@+id/buttonChooseFile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:text="Choose File" />
+
+                <ImageView
+                    android:id="@+id/respondentphoto"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="5dp"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/outline_account_circle_24"
+                    />
+            </LinearLayout>
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:padding="10dp">
+                <LinearLayout
+                    android:id="@+id/mainContainer"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp">
+
+                    <!-- FAMILY MEMBERS -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Table 1.2 - Family Members"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:padding="8dp"
+                        android:background="#607D8B"
+                        android:textColor="#fff"
+                        android:layout_marginTop="5dp"
+
+                        />
+
+                    <LinearLayout
+                        android:id="@+id/familyContainer"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddFamily"
+                        android:text="+ Add More"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#607d8b"
+                        android:layout_marginTop="5dp" />
+
+
+                    <!-- LAND HOLDING -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Table 1.3 - Land Holding Information"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:padding="8dp"
+                        android:background="#2196F3"
+                        android:textColor="#fff"
+                        android:layout_marginTop="5dp"/>
+
+                    <LinearLayout
+                        android:id="@+id/landContainer"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <Button
+                        android:id="@+id/btnAddLand"
+                        android:text="+ Add More"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="#2196F3"
+                        android:layout_marginTop="5dp" />
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="end"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp">
+
+                        <TextView
+                            android:text="Total Land (Acre):  "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <EditText
+                            android:id="@+id/txtlandContainertotal"
+                            android:enabled="false"
+                            android:layout_width="100dp"
+                            android:layout_height="wrap_content"
+                            android:text="0.00" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:id="@+id/mainContainergeotag"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="5dp"
+                    android:padding="10dp">
+
+                    <!-- Title -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Table: 1.4 Water Harvesting Structures Planning"
+                        android:textSize="18sp"
+                        android:padding="8dp"
+                        android:background="#607D8B"
+                        android:layout_marginTop="5dp"
+                        android:textColor="#fff" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:background="#fff"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Type of Structure"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp" />
+                        <EditText
+                            android:id="@+id/edittext_type_of_structure"
+                            android:hint="eg.1"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:editable="false"
+                            android:background="@drawable/spinner_background"
+                            />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Length (m)"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp" />
+                        <EditText
+                            android:id="@+id/edittext_length"
+                            android:hint="eg.10.5"
+                            android:inputType="numberDecimal"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Width (m)"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp" />
+
+                        <EditText
+                            android:id="@+id/edittext_width"
+                            android:hint="eg.10"
+                            android:inputType="numberDecimal"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Depth/Height (m)"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp" />
+                        <EditText
+                            android:id="@+id/edittext_depth"
+                            android:hint="eg.10.5"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:inputType="numberDecimal"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Latitude"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp" />
+
+                        <EditText
+                            android:id="@+id/edittext_latitude"
+                            android:hint="eg.23.45"
+                            android:inputType="numberDecimal"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Longitude"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp" />
+
+                        <EditText
+                            android:id="@+id/edittext_longitude"
+                            android:hint="eg.85.345"
+                            android:inputType="numberDecimal"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"/>
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="5dp"
+                            android:padding="8dp">
+
+                            <Button
+                                android:id="@+id/btngeotagimage"
+                                android:text="Geotagged Pre-Photos"
+                                android:layout_width="wrap_content"
+                                android:layout_height="45dp"
+                                android:layout_marginTop="5dp" />
+                            <ImageView
+                                android:id="@+id/waterbodygeotagphoto"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="5dp"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/outline_account_circle_24"
+                                />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </ScrollView>
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <LinearLayout
+                    android:id="@+id/layoutRoot"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp">
+
+                    <!-- Title Header -->
+                    <TextView
+                        android:text="Upload Documents"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:background="#6C7A89"
+                        android:padding="12dp"
+                        android:textColor="#FFFFFF"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        />
+
+                    <!-- Upload Field 1 -->
+                    <TextView
+                        android:text="Beneficiary Agreement Form"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        />
+
+                    <Button
+                        android:id="@+id/btnChooseAgreement"
+                        android:text="Choose File"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        />
+
+                    <TextView
+                        android:id="@+id/tvAgreementFileName"
+                        android:text="No file chosen"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <!-- Upload Field 2 -->
+                    <TextView
+                        android:text="Add Plot/Khata Ownership Document"
+                        android:textStyle="bold"
+
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                    <Button
+                        android:id="@+id/btnChooseKhata"
+                        android:text="Choose File"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        android:id="@+id/tvKhataFileName"
+                        android:text="No file chosen"
+
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <!-- Upload Field 3 -->
+                    <TextView
+                        android:text="Other Document"
+                        android:textStyle="bold"
+
+                        android:layout_width="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_height="wrap_content" />
+
+                    <Button
+                        android:id="@+id/btnChooseOther"
+                        android:text="Choose File"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"/>
+
+                    <TextView
+                        android:id="@+id/tvOtherFileName"
+                        android:text="No file chosen"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"/>
+
+                </LinearLayout>
+            </ScrollView>
+            <LinearLayout
+                android:id="@+id/layoutWHS"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                >
+
+                <!-- Header -->
+                <TextView
+                    android:text="Table 1.5-WHS Technical Feasibility"
+                    android:background="#3498DB"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <!-- Row 1: Catchment Area & Land Slope -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Catchment Area (ha)"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+
+                <EditText
+                    android:id="@+id/etCatchmentArea"
+                    android:hint="eg.10.5"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="8dp"
+                    android:inputType="numberDecimal"
+
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Land Slope"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+
+
+                <Spinner
+                    android:id="@+id/spLandSlope"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="8dp" />
+
+                <!-- Row 2: Bed Slope & Geographical Location -->
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Geographical Location"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+
+                <Spinner
+                    android:id="@+id/spGeoLocation"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="8dp" />
+
+
+                <!-- Row 3: Nature of Stream & Hydrological Location -->
+                <!--            <TextView-->
+                <!--                android:layout_width="wrap_content"-->
+                <!--                android:layout_height="wrap_content"-->
+                <!--                android:text="Nature of Stream"-->
+                <!--                android:textStyle="bold"-->
+                <!--                android:layout_marginTop="5dp" />-->
+                <!--            <Spinner-->
+                <!--                    android:id="@+id/spStreamNature"-->
+                <!--                    android:layout_weight="1"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="45dp"-->
+                <!--                    android:layout_marginTop="5dp"-->
+                <!--                    android:background="@drawable/spinner_background"-->
+                <!--                    android:padding="8dp" />-->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hydrological Location"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+
+                <Spinner
+                    android:id="@+id/spHydroLocation"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="8dp" />
+
+
+                <!-- Row 4: Distance & LULC -->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dist from drainage(m)"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+
+
+                <EditText
+                    android:id="@+id/etDrainageDistance"
+                    android:hint="Enter distance in meters"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="8dp"
+                    android:inputType="numberDecimal" />
+
+                <TextView android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LULC"
+                    android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+
+                <Spinner
+                    android:id="@+id/spLULC"
+                    android:layout_weight="1"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="8dp"/>
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="#FFFFFF">
+
+                    <!-- Catchment Area -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:text="Catchment Area: "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"
+                            android:layout_gravity="center_vertical"/>
+
+                        <EditText
+                            android:id="@+id/edittext_catchment_area"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="eg. 0.00"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="false"
+                            android:cursorVisible="false"
+                            android:padding="8dp"
+                            android:background="@android:color/transparent"
+                            android:textColor="#000000"
+                            android:textSize="16sp"
+                            android:textStyle="normal" />
+                    </LinearLayout>
+
+                    <!-- Land Slope -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:text="Land Slope: "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"/>
+
+                        <EditText
+                            android:id="@+id/edittext_land_slope"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="eg. 0.00"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="false"
+                            android:cursorVisible="false"
+                            android:padding="8dp"
+                            android:background="@android:color/transparent"
+                            android:textColor="#000000"
+                            android:textSize="16sp"
+                            android:textStyle="normal"/>
+                    </LinearLayout>
+
+
+
+
+                    <!-- Geographical -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:text="Geographical: "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"/>
+
+                        <EditText
+                            android:id="@+id/edittext_geographical"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="eg. 0.00"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="false"
+                            android:cursorVisible="false"
+                            android:padding="8dp"
+                            android:background="@android:color/transparent"
+                            android:textColor="#000000"
+                            android:textSize="16sp"
+                            android:textStyle="normal"/>
+                    </LinearLayout>
+
+                    <!-- Nature Of Stream -->
+                    <!--                <LinearLayout-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="wrap_content"-->
+                    <!--                    android:orientation="horizontal"-->
+                    <!--                    android:layout_marginTop="8dp">-->
+
+                    <!--                    <TextView-->
+                    <!--                        android:text="Nature Of Stream: "-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:textStyle="bold"/>-->
+
+                    <!--                    <EditText-->
+                    <!--                        android:id="@+id/edittext_stream_nature"-->
+                    <!--                        android:layout_width="0dp"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_weight="1"-->
+                    <!--                        android:hint="eg. 0.00"-->
+                    <!--                        android:inputType="none"-->
+                    <!--                        android:focusable="false"-->
+                    <!--                        android:clickable="false"-->
+                    <!--                        android:cursorVisible="false"-->
+                    <!--                        android:padding="8dp"-->
+                    <!--                        android:background="@android:color/transparent"-->
+                    <!--                        android:textColor="#000000"-->
+                    <!--                        android:textSize="16sp"-->
+                    <!--                        android:textStyle="normal"/>-->
+                    <!--                </LinearLayout>-->
+
+                    <!-- Hydrological -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:text="Hydrological: "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"/>
+
+                        <EditText
+                            android:id="@+id/edittext_hydro_location"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="eg. 0.00"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="false"
+                            android:cursorVisible="false"
+                            android:padding="8dp"
+                            android:background="@android:color/transparent"
+                            android:textColor="#000000"
+                            android:textSize="16sp"
+                            android:textStyle="normal"/>
+                    </LinearLayout>
+
+                    <!-- Distance Drainage Line -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:text="Distance Drainage Line: "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"/>
+
+                        <EditText
+                            android:id="@+id/edittext_drainage_distance"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="eg. 0.00"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="false"
+                            android:cursorVisible="false"
+                            android:padding="8dp"
+                            android:background="@android:color/transparent"
+                            android:textColor="#000000"
+                            android:textSize="16sp"
+                            android:textStyle="normal"/>
+                    </LinearLayout>
+
+                    <!-- LULC -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:text="LULC: "
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"/>
+
+                        <EditText
+                            android:id="@+id/edittext_lulc"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="eg. 0.00"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="false"
+                            android:cursorVisible="false"
+                            android:padding="8dp"
+                            android:background="@android:color/transparent"
+                            android:textColor="#000000"
+                            android:textSize="16sp"
+                            android:textStyle="normal"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Result Display -->
+                <EditText
+                    android:id="@+id/tvScore"
+                    android:text="Total Score: 0.00 %"
+                    android:textStyle="bold"
+                    android:textColor="#E74C3C"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"/>
+            </LinearLayout>
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:id="@+id/layoutMain"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- Header -->
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:text="Table 1.6 - Water User Group"
+                            android:textStyle="bold"
+                            android:background="#3498DB"
+                            android:textColor="#fff"
+                            android:padding="12dp"
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_height="wrap_content" />
+
+
+                    </LinearLayout>
+
+                    <!-- Dynamic rows container -->
+                    <LinearLayout
+                        android:id="@+id/layoutRows"
+                        android:orientation="vertical"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <!-- Total -->
+                    <Button
+                        android:id="@+id/btnAddMorebenf"
+                        android:text="+ Add More"
+                        android:layout_width="wrap_content"
+                        android:backgroundTint="#3498DB"
+                        android:layout_height="wrap_content" />
+
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="end"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp">
+
+                        <TextView
+                            android:text="Total Land (Acre):"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                        <EditText
+                            android:id="@+id/etTotalLand"
+                            android:enabled="false"
+                            android:layout_width="100dp"
+                            android:layout_height="wrap_content"
+                            android:text="0.00" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </ScrollView>
+            <Button
+                android:id="@+id/btnsubmit"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone"
+                android:text="Update" />
+
+            <Button
+                android:id="@+id/btnclose"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:backgroundTint="#6ABBE9"
+                android:layout_marginBottom="20dp"
+                android:text="Close" />
+
+        </LinearLayout>
+
+
+
+    </ScrollView>
+
+</RelativeLayout>
+
+
+
+

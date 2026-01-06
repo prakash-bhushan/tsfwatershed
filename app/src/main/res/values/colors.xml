@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#e4f3ff</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="btn">#2b6db9</color>
+    <color name="appthem">#3776bb</color>
+    <color name="text">#011b3a</color>
+    <color name="lighttext">#e2ecec</color>
+    <color name="primary">#3776BB</color>
+    <color name="on_primary">#FFFFFF</color> <!-- white text/icons on blue -->
+    <color name="secondary">#2b6db9</color> <!-- optional -->
+    <color name="on_secondary">#000000</color>
+    <color name="background">#FFFFFF</color>
+    <color name="on_background">#000000</color>
+    <color name="surface">#F2F2F2</color>
+    <color name="on_surface">#121212</color>
+    <color name="light_blue">#203776BB</color>
+
+</resources>

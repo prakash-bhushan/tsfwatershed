@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#fff">
+    <include
+        android:id="@+id/header"
+        layout="@layout/header"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        />
+    <include
+        android:id="@+id/footer"
+        layout="@layout/footer"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" />
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:layout_below="@+id/header"
+        android:layout_above="@+id/footer"
+        android:background="#F5F7FA">
+
+        <!-- main content here -->
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_marginTop="5dp"
+            android:layout_height="wrap_content">
+
+            <!-- Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="2dp">
+
+                <!-- Heading: Baseline -->
+                <TextView
+                    android:id="@+id/textBaseline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Baseline"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:paddingBottom="3dp" />
+
+                <!-- Subheading: ADD - Beneficiary -->
+                <TextView
+                    android:id="@+id/textAddBeneficiary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ADD - Beneficiary Agriculture Details"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#3F51B5"
+                    android:paddingBottom="3dp" />
+
+                <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <LinearLayout android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="5dp">
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Table 1.7- Crop Details"
+                                android:textStyle="bold"
+                                android:background="#93989B"
+                                android:textColor="#fff"
+                                android:padding="12dp"
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content" />
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/layoutCropContainer"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <Button
+                            android:id="@+id/btnAddCrop"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="#93989B"
+                            android:text="+ Add More" />
+
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="8dp">
+
+                            <TextView
+                                android:text="Total Net Income (₹)"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content" />
+
+                            <EditText
+                                android:id="@+id/etTotalNetIncome"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content"
+                                android:enabled="false" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </ScrollView>
+                <ScrollView
+                    android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:padding="10dp">
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Table 1.8 - Livestock Details"
+                                android:textStyle="bold"
+                                android:background="#138DD7"
+                                android:textColor="#fff"
+                                android:padding="12dp"
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content" />
+
+
+                        </LinearLayout>
+                        <LinearLayout
+                            android:id="@+id/layoutLivestockContainer"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <Button
+                            android:id="@+id/btnAddLivestock"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="#138DD7"
+                            android:text="+ Add More" />
+
+
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="10dp">
+
+                            <TextView
+                                android:text="Total Net Income (₹)"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content" />
+
+                            <EditText
+                                android:id="@+id/etTotalNetIncomeStock"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:enabled="false"
+
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                </ScrollView>
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <LinearLayout android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Table 1.9 - Other Allied Sector"
+                                android:textStyle="bold"
+                                android:background="#616D73"
+                                android:textColor="#fff"
+                                android:padding="12dp"
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content" />
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/layoutAlliedContainer"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <Button
+                            android:id="@+id/btnAddMoreallied"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="#616D73"
+                            android:text="+ Add More" />
+
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="10dp">
+
+                            <TextView
+                                android:text="Total Net Income (₹)"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content" />
+
+                            <EditText
+                                android:id="@+id/etTotalNetIncomeallied"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:enabled="false"
+                                android:editable="false"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:text="Enterprise / Business"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <Spinner
+                            android:id="@+id/spAlliedSectorEnterpriseBusiness"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"
+                            android:padding="8dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:id="@+id/microlabeltext"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:text="Table 1.9A - Micro Enterprises / Small Business"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:padding="8dp"
+                            android:background="#616D73"
+                            android:textColor="#fff"
+                            android:layout_marginTop="5dp"
+
+                            />
+
+                        <LinearLayout
+                            android:id="@+id/layoutBusinessContainer"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+
+                        <Button
+                            android:id="@+id/btnAddMoreBusiness"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+ Add More"
+                            android:backgroundTint="#616D73" />
+
+
+                        <LinearLayout
+                            android:id="@+id/layoutBusinessContainerviewalldata"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="10dp">
+
+                            <TextView
+                                android:id="@+id/txt_netincome"
+                                android:text="Total Net Income (₹)"
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content" />
+
+                            <EditText
+                                android:id="@+id/etTotalNetIncomeBusiness"
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:enabled="false" />
+                        </LinearLayout>
+
+
+
+                        <TextView
+                            android:text="Is there any Daily Wage Labor?"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <Spinner
+                            android:id="@+id/spAlliedDailyWageLabor"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"
+                            android:padding="8dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:id="@+id/dwglabel"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:text="Table 1.9B - Daily Wage Labor"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:padding="8dp"
+                            android:background="#2196F3"
+                            android:textColor="#fff"
+                            android:layout_marginTop="5dp"
+
+                            />
+
+                        <LinearLayout
+                            android:id="@+id/layoutDailyWageContainer"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <Button
+                            android:id="@+id/btnAddMoreDailyWage"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+ Add More"
+                            android:backgroundTint="#007BFF"
+                            android:textColor="#fff"
+                            android:layout_marginTop="8dp" />
+
+                        <LinearLayout
+                            android:id="@+id/totanetincomewage"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp">
+
+                            <TextView
+                                android:text="Total Net Income (₹)"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content" />
+
+                            <EditText
+                                android:id="@+id/etTotalNetIncomeDailyWage"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:enabled="false"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                </ScrollView>
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <LinearLayout android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Table 1.10 - Source of Family Income"
+                                android:textStyle="bold"
+                                android:background="#616D73"
+                                android:textColor="#fff"
+                                android:padding="12dp"
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+                        <TextView
+                            android:text="Occupation"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/Occupationag"
+                            android:hint="Agriculture and Allied"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:text="Agriculture and Allied"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:cursorVisible="false"
+                            android:longClickable="false"
+                            android:clickable="false"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+                        <TextView
+                            android:text="Source Type"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <Spinner
+                            android:id="@+id/spnencomesourcetype"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"
+                            android:padding="8dp"
+                            android:entries="@array/income_source_type"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:text="No of Days Engagement"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            />
+                        <EditText
+                            android:id="@+id/NoofDaysEngagementag"
+                            android:hint=""
+                            android:inputType="number"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"
+
+                            />
+
+
+                        <TextView
+                            android:text="Member Involved"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/memberinvolvedag"
+                            android:hint=""
+                            android:inputType="number"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+
+                        <TextView
+                            android:text="Annual Income (₹)"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/AnnualIncomeag"
+                            android:hint=""
+
+                            android:focusable="false"
+                            android:cursorVisible="false"
+                            android:longClickable="false"
+                            android:clickable="false"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+
+
+                        <TextView
+                            android:text="Occupation"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/Occupationmicroenterprise"
+                            android:hint="Micro Enterprise"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Micro Enterprise"
+                            android:inputType="number"
+                            android:focusable="false"
+                            android:cursorVisible="false"
+                            android:longClickable="false"
+                            android:clickable="false"
+                            android:background="@drawable/spinner_background"  />
+                        <TextView
+                            android:text="Source Type"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <Spinner
+                            android:id="@+id/spnencomesourcetypemicroenterprise"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"
+                            android:padding="8dp"
+                            android:entries="@array/income_source_type"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:text="No of Days Engagement"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/NoofDaysEngagementmicroenterprise"
+                            android:hint=""
+                            android:inputType="number"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+
+
+                        <TextView
+                            android:text="Member Involved"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/memberinvolvedmicroenterprise"
+                            android:hint=""
+                            android:inputType="number"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+
+                        <TextView
+                            android:text="Annual Income (₹)"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/AnnualIncomemicroenterprise"
+                            android:hint=""
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:cursorVisible="false"
+                            android:longClickable="false"
+                            android:clickable="false"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:entries="@array/income_source_type"
+                            android:background="@drawable/spinner_background"  />
+
+                        <TextView
+                            android:text="Occupation"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/Occupationwagelabor"
+                            android:hint="Wage Labor"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:text="Wage Labor"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:cursorVisible="false"
+                            android:longClickable="false"
+                            android:clickable="false"
+                            android:background="@drawable/spinner_background"  />
+                        <TextView
+                            android:text="Source Type"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <Spinner
+                            android:id="@+id/spnencomesourcetypewagelabor"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:entries="@array/income_source_type"
+                            android:background="@drawable/spinner_background"
+                            android:padding="8dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:text="No of Days Engagement"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/NoofDaysEngagementwagelabor"
+                            android:hint=""
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:inputType="number"
+                            android:background="@drawable/spinner_background"  />
+
+
+                        <TextView
+                            android:text="Member Involved"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/memberinvolvedwagelabor"
+                            android:hint=""
+                            android:inputType="number"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+
+                        <TextView
+                            android:text="Annual Income (₹)"
+                            android:textStyle="bold"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                        <EditText
+                            android:id="@+id/AnnualIncomewagelabor"
+                            android:hint=""
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:cursorVisible="false"
+                            android:longClickable="false"
+                            android:clickable="false"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/spinner_background"  />
+
+                        <LinearLayout
+                            android:id="@+id/lrtotalfamilyincome"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp">
+
+                            <TextView
+                                android:text="Total Income (₹)"
+                                android:layout_width="0dp"
+                                android:layout_weight="1"
+                                android:layout_height="wrap_content" />
+
+                            <EditText
+                                android:id="@+id/etTotalfinalincome"
+                                android:layout_width="0dp"
+                                android:hint="e.g. 100000.00"
+                                android:layout_weight="1"
+                                android:enabled="false"
+                                android:layout_height="wrap_content" />
+                        </LinearLayout>
+
+
+
+                    </LinearLayout>
+
+                </ScrollView>
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnsubmit"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginBottom="20dp"
+                android:text="Submit" />
+
+            <Button
+                android:id="@+id/btnclose"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:backgroundTint="#6ABBE9"
+                android:layout_marginBottom="20dp"
+                android:text="Close" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

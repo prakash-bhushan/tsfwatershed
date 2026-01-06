@@ -1,0 +1,100 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp">
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name of Beneficiary"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+
+    <EditText
+        android:id="@+id/etName"
+        android:hint="Beneficiary"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+
+    <Spinner
+        android:id="@+id/spCategory"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp" />
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plot/Khata No."
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/etPlotNo"
+        android:hint="Plot/Khata No."
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp" />
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Land Area (Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/etLandArea"
+        android:hint="Land Area"
+        android:inputType="numberDecimal"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"/>
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Potential Irrigation (Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/etIrrigation"
+        android:hint="Irrigation"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp" />
+    <ImageButton
+        android:id="@+id/btnRemoveRow"
+        android:src="@android:drawable/ic_delete"
+        android:background="?android:selectableItemBackground"
+        android:layout_width="40dp"
+        android:layout_marginTop="5dp"
+        android:layout_height="wrap_content" />
+</LinearLayout>

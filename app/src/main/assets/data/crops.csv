@@ -1,0 +1,154 @@
+id,category_id,name
+1,1,Maize
+2,1,Paddy summer
+3,1,Jowar
+4,1,Bajra
+5,1,Ragi
+6,1,Wheat
+7,1,Sweet Corn
+8,1,Baby corn
+9,5,Maize
+10,5,Paddy summer
+11,5,Jowar
+12,5,Bajra
+13,5,Ragi
+14,5,Wheat
+15,5,Sweet Corn
+16,5,Baby corn
+17,9,Maize
+18,9,Paddy summer
+19,9,Jowar
+20,9,Bajra
+21,9,Ragi
+22,9,Wheat
+23,9,Sweet Corn
+24,9,Baby corn
+25,2,Mustard 
+26,2,  Sesamum ( Til)
+27,2,  Linseed ( Tisi)
+28,2,  Sunflower 
+29,2,  Ground Nut
+30,6,Mustard 
+31,6,  Sesamum ( Til)
+32,6,  Linseed ( Tisi)
+33,6,  Sunflower 
+34,6,  Ground Nut
+35,10,Mustard 
+36,10,  Sesamum ( Til)
+37,10,  Linseed ( Tisi)
+38,10,  Sunflower 
+39,10,  Ground Nut
+40,3,Green Gram 
+41,3,  Kulthi
+42,3,  Pigeon pea ( Tuar)
+43,3,  Blackgram
+44,3,  Gram
+45,3,  Lentil ( Masur)
+46,3,  Horse Gram
+47,7,Green Gram 
+48,7,  Kulthi
+49,7,  Pigeon pea ( Tuar)
+50,7,  Blackgram
+51,7,  Gram
+52,7,  Lentil ( Masur)
+53,7,  Horse Gram
+54,11,Green Gram 
+55,11,  Kulthi
+56,11,  Pigeon pea ( Tuar)
+57,11,  Blackgram
+58,11,  Gram
+59,11,  Lentil ( Masur)
+60,11,  Horse Gram
+61,4,Cabbage
+62,4,Tomato
+63,4,Cherry Tomato
+64,4,Brinjal
+65,4,Chili
+66,4,Cauliflower
+67,4,Broccoli
+68,4,Red cabbage
+69,4,Radish
+70,4,Carrot
+71,4,Beetroot
+72,4,Bean
+73,4,French Bean
+74,4,Long bean
+75,4,Cluster bean
+76,4,Capscicum
+77,4,Coloured Bell Peppers
+78,4,Bitter gourd
+79,4,Bottle gourd
+80,4,Ridge gourd
+81,4,Pumpkin
+82,4,Cucumber
+83,4,Musk Melon
+84,4,Water Melon
+85,4,Methi
+86,4,Spinach (Palak)
+87,4,Amaranthus (red and green)
+88,4,Corainder
+89,4,Okra
+90,4,Cowpea (red and green)
+91,4,Seeds Kosala Saag
+92,8,Cabbage
+93,8,Tomato
+94,8,Cherry Tomato
+95,8,Brinjal
+96,8,Chili
+97,8,Cauliflower
+98,8,Broccoli
+99,8,Red cabbage
+100,8,Radish
+101,8,Carrot
+102,8,Beetroot
+103,8,Bean
+104,8,French Bean
+105,8,Long bean
+106,8,Cluster bean
+107,8,Capscicum
+108,8,Coloured Bell Peppers
+109,8,Bitter gourd
+110,8,Bottle gourd
+111,8,Ridge gourd
+112,8,Pumpkin
+113,8,Cucumber
+114,8,Musk Melon
+115,8,Water Melon
+116,8,Methi
+117,8,Spinach (Palak)
+118,8,Amaranthus (red and green)
+119,8,Corainder
+120,8,Okra
+121,8,Cowpea (red and green)
+122,8,Seeds Kosala Saag
+123,12,Cabbage
+124,12,Tomato
+125,12,Cherry Tomato
+126,12,Brinjal
+127,12,Chili
+128,12,Cauliflower
+129,12,Broccoli
+130,12,Red cabbage
+131,12,Radish
+132,12,Carrot
+133,12,Beetroot
+134,12,Bean
+135,12,French Bean
+136,12,Long bean
+137,12,Cluster bean
+138,12,Capscicum
+139,12,Coloured Bell Peppers
+140,12,Bitter gourd
+141,12,Bottle gourd
+142,12,Ridge gourd
+143,12,Pumpkin
+144,12,Cucumber
+145,12,Musk Melon
+146,12,Water Melon
+147,12,Methi
+148,12,Spinach (Palak)
+149,12,Amaranthus (red and green)
+150,12,Corainder
+151,12,Okra
+152,12,Cowpea (red and green)
+153,12,Seeds Kosala Saag

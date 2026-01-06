@@ -1,0 +1,173 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="5dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Seasons Type"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <Spinner android:id="@+id/spSeason"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_weight="1" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <Spinner android:id="@+id/spCategory"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_weight="1" />
+
+
+    <TextView
+        android:id="@+id/spcrop"
+        android:text="Crop"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <Spinner android:id="@+id/spCrop"  android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_weight="1" />
+
+    <TextView
+
+        android:text="Cultivated Area(Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/etArea"
+        android:hint="Cultivated Area(Acre)" android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+    <TextView
+
+        android:text="Total Production in Qtl"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <EditText android:id="@+id/etProduction"
+        android:hint=" Total Production in Qtl"
+        android:inputType="numberDecimal"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Productivity (Qtl/Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/etProductivity"
+        android:hint="Productivity (Qtl/Acre)"
+
+        android:layout_weight="1" android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:editable="false"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Market Rate(₹) /Qtl"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <EditText android:id="@+id/etMarketRate"
+        android:hint="Market Rate(₹) /Qtl"
+        android:inputType="numberDecimal"
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Total Income (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/etTotalIncome"
+        android:hint="Total Income (₹)"
+        android:layout_weight="1" android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:editable="false"
+        android:inputType="numberDecimal"
+        android:background="@drawable/spinner_background" />
+
+
+
+    <TextView
+
+        android:text="Total Cost of Cultivation(₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/etCost"
+        android:hint="Total Cost of Cultivation(₹)" android:inputType="numberDecimal"
+        android:layout_weight="1" android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:text="Net Income (₹)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/netincome"
+        android:hint="Net Income (₹)"
+        android:inputType="numberDecimal"
+        android:enabled="false" android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <ImageButton android:id="@+id/btnRemove" android:src="@android:drawable/ic_delete"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless" />
+</LinearLayout>

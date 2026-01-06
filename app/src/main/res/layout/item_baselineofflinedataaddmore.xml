@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp"
+    card_view:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Row: Unit + District -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvUnit"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvDist"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+        </LinearLayout>
+
+        <!-- Row: Block + Panchayat -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvBlock"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvPanchayat"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+        </LinearLayout>
+
+        <!-- Row: Village + WHS Code -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvVillage"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+            <TextView
+                android:id="@+id/tvRespondent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text=""
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#133754"/>
+
+<!--            <TextView-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:id="@+id/tvWhsCode"-->
+<!--                android:text=""-->
+<!--                android:textSize="14sp"-->
+<!--                android:textColor="#333"/>-->
+        </LinearLayout>
+
+        <!-- Row: WHS Type + Beneficiary -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+<!--            <TextView-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:id="@+id/tvWhsType"-->
+<!--                android:text=""-->
+<!--                android:textSize="14sp"-->
+<!--                android:textColor="#333"/>-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/tvRespondent"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:text=""-->
+<!--                android:textSize="16sp"-->
+<!--                android:textStyle="bold"-->
+<!--                android:textColor="#133754"/>-->
+        </LinearLayout>
+
+        <!-- Row: Survey Date + Size -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvSurveyDate"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:id="@+id/tvMobile"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#333"/>
+
+        </LinearLayout>
+<!--        <TextView-->
+<!--            android:id="@+id/tvMobile"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text=""-->
+<!--            android:textSize="14sp"-->
+<!--            android:textColor="#666"-->
+<!--            android:layout_marginBottom="12dp"/>-->
+
+
+        <!-- Row: Mobile -->
+
+        <!-- Row: Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="1"
+            android:gravity="center">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnaddmember"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add agri baseline"
+                style="?attr/materialButtonOutlinedStyle"
+                android:backgroundTint="#1976D2"
+                android:textColor="@android:color/white"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnview"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="View"
+                style="?attr/materialButtonOutlinedStyle"
+                android:backgroundTint="#B0B1B3"
+                android:visibility="gone"
+                android:textColor="@android:color/white"
+                android:layout_margin="4dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnupload"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Upload"
+                style="?attr/materialButtonOutlinedStyle"
+                android:backgroundTint="#03A9F4"
+                android:textColor="@android:color/white"
+                android:layout_margin="4dp"/>
+        </LinearLayout>
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

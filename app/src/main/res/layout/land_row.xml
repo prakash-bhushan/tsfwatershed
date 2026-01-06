@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#fff">
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plot/Khata Number"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editTextKhataNumber"
+        android:hint="Plot/Khata Number"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Type Of Land"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <Spinner
+        android:id="@+id/spinnerlandtype"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/spinner_background"
+        android:spinnerMode="dialog" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Area (Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editTextTotalArea"
+        android:hint="Total Area (Acre)"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Irrigated Area (Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+
+    <EditText
+        android:id="@+id/editTextIrrigatedArea"
+        android:hint="Irrigated Area (Acre)"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_marginTop="5dp"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Non-Irrigated Area (Acre)"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+
+    <EditText
+        android:id="@+id/editTextNonIrrigatedArea"
+        android:hint="Non-Irrigated Area"
+        android:layout_width="match_parent"
+        android:editable="false"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"/>
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Source of Irrigation"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/spinnerWaterSources"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background"
+        android:spinnerMode="dialog" />
+
+
+
+
+    <ImageButton
+        android:id="@+id/btnDeleteLand"
+        android:src="@android:drawable/ic_delete"
+        android:background="@android:color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_height="wrap_content" />
+</LinearLayout>

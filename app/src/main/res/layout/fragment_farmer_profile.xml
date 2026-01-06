@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".watersheduserform.FarmerProfileFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="5dp"
+        android:padding="10dp">
+        <LinearLayout
+            android:id="@+id/farmerdetial"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp">
+
+
+    <TextView
+        android:id="@+id/section_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Table no. 1.1 - Farmer Profile"
+        android:background="#3498db"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:textStyle="bold" />
+    <!-- Project Name -->
+    <TextView
+        android:id="@+id/textViewProjectLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Project Name:*"
+        android:layout_marginTop="5dp"
+        />
+    <Spinner
+        android:id="@+id/spinner_project"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp"/>
+    <!-- TSF Unit -->
+    <TextView
+        android:id="@+id/textViewUnitLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name of TSF Operational Area/Unit:*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/spinner_unit"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp" />
+    <!-- State Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="State Name:*"
+        android:id="@+id/textViewStateLabel"
+        android:layout_marginTop="5dp"
+        />
+    <Spinner
+        android:id="@+id/spinner_state"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp" />
+    <!-- Date of Survey -->
+    <TextView
+        android:id="@+id/textViewDateLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date of Survey:*"
+        android:layout_marginTop="5dp"/>
+    <EditText
+        android:id="@+id/edittext_date"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="dd-mm-yyyy"
+        android:focusable="false"
+        android:inputType="none"
+        android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"/>
+    <!-- State Name -->
+    <TextView
+        android:id="@+id/textbline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Year of Baseline Survey:*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/year_baseline"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp" />
+    <TextView
+        android:id="@+id/textdist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="District Name:*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/dstrict"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp" />
+    <TextView
+        android:id="@+id/textblock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Block Name:*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/block"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp" />
+    <TextView
+        android:id="@+id/textpunchayat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Panchayat Name:*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/punchayat"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:layout_marginTop="5dp"
+        android:padding="8dp" />
+    <TextView
+        android:id="@+id/textvilllage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Village Name:*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/village"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_marginTop="5dp"/>
+    <TextView
+        android:id="@+id/textprojecttype"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WHS(Project Type):*"
+        android:layout_marginTop="5dp" />
+    <Spinner
+        android:id="@+id/projecttype"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/spinner_background"
+        android:padding="8dp"
+        android:layout_marginTop="5dp"/>
+    <TextView
+        android:id="@+id/textNameofRespondent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name of Respondent:*"
+        android:layout_marginTop="5dp"/>
+    <EditText
+        android:id="@+id/edittextnameofrespondent"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="Enter Name of Respondent"
+        android:focusable="true"
+        android:clickable="true"
+        android:inputType="textPersonName"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/spinner_background" />
+    <TextView
+        android:id="@+id/textMobilenumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mobile number:*"
+        android:layout_marginTop="5dp" />
+    <EditText
+        android:id="@+id/edittextmobilenumber"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:hint="Enter Mobile number"
+        android:layout_marginTop="5dp"
+        android:maxLength ="10"
+        android:inputType="number"
+        android:background="@drawable/spinner_background" />
+    <TextView
+        android:id="@+id/textMobilenumberalternet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alternate Mobile Number:"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp" />
+    <EditText
+        android:id="@+id/edittextmobilenumberalertmobileno"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:hint="Enter Mobile number"
+        android:layout_marginTop="5dp"
+        android:maxLength ="10"
+        android:inputType="number"
+        android:background="@drawable/spinner_background" />
+    <TextView
+        android:id="@+id/textRespondentPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="Upload Respondent Photo:*"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="8dp"
+        android:background="#2b6db9"
+        android:textColor="#fff"
+        android:layout_marginTop="10dp"
+        />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

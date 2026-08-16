@@ -1,6 +1,7 @@
 package com.tatasteel.tsfwatershed.Adapter;
 
 import static android.app.PendingIntent.getActivity;
+import static android.content.Context.MODE_PRIVATE;
 
 import static java.security.AccessController.getContext;
 
@@ -67,6 +68,7 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
     private List<BaselineModel> dataList;
     String userName;
     int user_id;
+    String mobilenumber;
     String beneficiaryName = "";
     String plotKhataNo = "";
     public DataAdapter(List<BaselineModel> dataList) {
@@ -74,6 +76,8 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
     }
     ConnectionDetector cd ;
     Context context;
+    private SharedPreferences sharedPreferences;
+
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
         TextView tvRespondent, tvMobile;
@@ -94,9 +98,17 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
         View view = LayoutInflater.from(parent.getContext())
                 .inflate(R.layout.item_baseline, parent, false);
         SharedPreferences sharedPreferencesuser = parent.getContext()
-                .getSharedPreferences("UserLoginData", Context.MODE_PRIVATE);
+                .getSharedPreferences("UserLoginData", MODE_PRIVATE);
         userName = sharedPreferencesuser.getString("email", "email");
         user_id  = Integer.parseInt(String.valueOf(sharedPreferencesuser.getInt("user_id", user_id)));
+
+        mobilenumber = sharedPreferencesuser.getString("mobile", "");
+
+        Log.d("USER_PREF", "Email : " + userName);
+        Log.d("USER_PREF", "User Id : " + user_id);
+        Log.d("USER_PREF", "Mobile : " + mobilenumber);
+
+
         return new ViewHolder(view);
     }
 
@@ -106,9 +118,11 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
         holder.tvRespondent.setText(model.getRespondent());
         holder.tvMobile.setText("Mobile: " + model.getMobile());
         cd = new ConnectionDetector(this);
+        String status = model.getOnlineuploadstatus();
+
 
         // 🔒 Disable buttons if already uploaded
-        if ("True".equalsIgnoreCase(model.getOnlineuploadstatus())) {
+        if (status != null && status.equalsIgnoreCase("True")) {
             holder.btnUpload.setEnabled(false);
             holder.btnUpload.setAlpha(0.5f); // make it look disabled
             holder.btnEdit.setEnabled(false);
@@ -118,14 +132,20 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
             holder.btnagribaseline.setVisibility(View.VISIBLE);
             holder.btnUpload.setVisibility(View.GONE);
             holder.btnEdit.setVisibility(View.GONE);
-        } else {
+        }
+        else {
+            holder.btnUpload.setVisibility(View.VISIBLE);
+            holder.btnEdit.setVisibility(View.GONE);
+
             holder.btnUpload.setEnabled(true);
             holder.btnUpload.setAlpha(1f);
+
             holder.btnEdit.setEnabled(true);
             holder.btnEdit.setAlpha(1f);
+
+            holder.btnagribaseline.setVisibility(View.GONE);
             holder.btnagribaseline.setEnabled(false);
             holder.btnagribaseline.setAlpha(0.5f);
-            holder.btnagribaseline.setVisibility(View.GONE);
 
         }
 
@@ -444,8 +464,36 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
             cursorWaterUserGroups.close();
         }
 
-    // ------------------ FINAL PAYLOAD ------------------
+        // ------------------ Login USER ID ------------------
+
+// ======================================================
+// USER
+// ======================================================
+
+// Read data from SharedPreferences
+        //SharedPreferences sharedPreferences = context.getSharedPreferences("LoginPrefs", MODE_PRIVATE);
+
+// Get stored login details
+       // int userId = sharedPreferences.getInt("userId", 0);
+       // String mobile = sharedPreferences.getString("mobile", "");
+
+// Create User Array
+        JsonArray userArray = new JsonArray();
+
+// Create User Object
+        JsonObject userObject = new JsonObject();
+        userObject.addProperty("id", user_id);          // Integer
+        userObject.addProperty("mobile", mobilenumber);      // String
+
+// Add object to array
+        userArray.add(userObject);
+
+
+
+
+        // ------------------ FINAL PAYLOAD ------------------
     JsonObject finalPayload = new JsonObject();
+    finalPayload.add("user", userArray);
     finalPayload.add("baseline", baselineArray);
     finalPayload.add("household", householdArray);
     finalPayload.add("lands", landrecordArray);
@@ -543,6 +591,8 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
 
     });
 }
+
+
 
     // ------------------ Helper method ------------------
 //    private String getBlobAsBase64(SQLiteDatabase db, String table, String column, String idColumn, int idValue) {
@@ -1140,7 +1190,7 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
     public void uploadAgriBaselineFromSQLite(Context context, String mobile_number) {
 
         SharedPreferences sharedPreferences =
-                context.getSharedPreferences("UserLoginData", Context.MODE_PRIVATE);
+                context.getSharedPreferences("UserLoginData", MODE_PRIVATE);
         String token = sharedPreferences.getString("token", "");
 
         ProgressDialog progressDialog = new ProgressDialog(context);
@@ -1617,7 +1667,7 @@ public class DataAdapter extends RecyclerView.Adapter<DataAdapter.ViewHolder> {
 
     private void uploadFinalPayload(Context context, JsonObject finalPayload, ProgressDialog progressDialog) {
 
-        SharedPreferences sharedPreferences = context.getSharedPreferences("UserLoginData", Context.MODE_PRIVATE);
+        SharedPreferences sharedPreferences = context.getSharedPreferences("UserLoginData", MODE_PRIVATE);
         String token = sharedPreferences.getString("token", "");
 
         OkHttpClient client = new OkHttpClient();

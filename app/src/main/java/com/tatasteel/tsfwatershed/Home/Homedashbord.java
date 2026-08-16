@@ -3,6 +3,7 @@ package com.tatasteel.tsfwatershed.Home;
 import android.app.ProgressDialog;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.os.Handler;
@@ -53,9 +54,9 @@ public class Homedashbord extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-      binding = ActivityHomedashbordBinding.inflate(getLayoutInflater());
-       setContentView(binding.getRoot());
-     setSupportActionBar(binding.appBarHomedashbord.toolbar);
+        binding = ActivityHomedashbordBinding.inflate(getLayoutInflater());
+        setContentView(binding.getRoot());
+        setSupportActionBar(binding.appBarHomedashbord.toolbar);
 
         DrawerLayout drawer = binding.drawerLayout;
         NavigationView navigationView = binding.navView;
@@ -68,9 +69,9 @@ public class Homedashbord extends AppCompatActivity {
         NavController navController = Navigation.findNavController(this, R.id.nav_host_fragment_content_homedashbord);
         NavigationUI.setupActionBarWithNavController(this, navController, mAppBarConfiguration);
         NavigationUI.setupWithNavController(navigationView, navController);
-
-      //  SharedPreferences sharedPreferences = getSharedPreferences("UserLoginData", MODE_PRIVATE);
-      //  String email = sharedPreferences.getString("email", "Unknown");
+        dbHelper = new DBHelper(this);
+        //  SharedPreferences sharedPreferences = getSharedPreferences("UserLoginData", MODE_PRIVATE);
+        //  String email = sharedPreferences.getString("email", "Unknown");
         View headerView = navigationView.getHeaderView(0);
         TextView textUserName = headerView.findViewById(R.id.textUserName);
 
@@ -86,7 +87,7 @@ public class Homedashbord extends AppCompatActivity {
         } else {
             Log.e("Homedashbord", "Header textUserName not found!");
         }
-      //  textUserName.setText(userName);
+        //  textUserName.setText(userName);
 
         ViewPager2 viewPager2 = findViewById(R.id.imageSlider);
         CircleIndicator3 indicator = findViewById(R.id.indicator);
@@ -155,12 +156,13 @@ public class Homedashbord extends AppCompatActivity {
                         runOnUiThread(() -> {
                             hideLoadingDialog();
                             if (response.isSuccessful()) {
+                                clearAllTables();
                                 // ✅ Clear SharedPreferences
                                 SharedPreferences.Editor editor = sharedPreferences.edit();
                                 editor.clear();
                                 editor.apply();
 
-                                clearAllTables();
+
                                 // 🔄 Navigate to login screen
                                 Intent intent = new Intent(Homedashbord.this, Userlogin.class);
                                 intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
@@ -172,7 +174,7 @@ public class Homedashbord extends AppCompatActivity {
 
 
                             } else {
-                               // showAlert("Logout Failed", "Server responded with error");
+                                // showAlert("Logout Failed", "Server responded with error");
                             }
                         });
 
@@ -180,7 +182,7 @@ public class Homedashbord extends AppCompatActivity {
                         e.printStackTrace();
                         runOnUiThread(() -> {
                             hideLoadingDialog();
-                           // showAlert("Error", "Something went wrong: " + e.getMessage());
+                            // showAlert("Error", "Something went wrong: " + e.getMessage());
                         });
                     }
                 }).start();
@@ -217,32 +219,50 @@ public class Homedashbord extends AppCompatActivity {
     }
 
     public void clearAllTables() {
+
+        Log.d("DB_DELETE", "clearAllTables() called");
+
         if (dbHelper == null) {
             Log.e("DB_ERROR", "DBHelper is null!");
             return;
         }
 
         SQLiteDatabase db = dbHelper.getWritableDatabase();
-        db.beginTransaction();
+
         try {
-            db.execSQL("DELETE FROM baselines");
-            db.execSQL("DELETE FROM households");
-            db.execSQL("DELETE FROM lands");
-            db.execSQL("DELETE FROM water_harvesting_structures");
-            db.execSQL("DELETE FROM beneficiary_documents");
-            db.execSQL("DELETE FROM technical_feasibilities");
-            db.execSQL("DELETE FROM water_user_groups");
-            db.execSQL("DELETE FROM crop_planning");
-            db.execSQL("DELETE FROM livestock");
-            db.execSQL("DELETE FROM other_allied_sector");
-            db.execSQL("DELETE FROM micro_enterprises");
-            db.execSQL("DELETE FROM daily_wage_labors");
-            db.execSQL("DELETE FROM sources_of_income");
+            db.beginTransaction();
+
+            db.delete("baselines", null, null);
+            db.delete("households", null, null);
+            db.delete("lands", null, null);
+            db.delete("water_harvesting_structures", null, null);
+            db.delete("beneficiary_documents", null, null);
+            db.delete("technical_feasibilities", null, null);
+            db.delete("water_user_groups", null, null);
+            db.delete("crop_planning", null, null);
+            db.delete("livestock", null, null);
+            db.delete("other_allied_sector", null, null);
+            db.delete("micro_enterprises", null, null);
+            db.delete("daily_wage_labors", null, null);
+            db.delete("sources_of_income", null, null);
+
             db.setTransactionSuccessful();
+
+            Log.d("DB_DELETE", "All tables deleted");
+
+        } catch (Exception e) {
+            Log.e("DB_DELETE", "Error deleting tables", e);
         } finally {
             db.endTransaction();
-            db.close();
         }
+
+        Cursor c = db.rawQuery("SELECT COUNT(*) FROM baselines", null);
+        if (c.moveToFirst()) {
+            Log.d("DB_DELETE", "Baselines count after delete = " + c.getInt(0));
+        }
+        c.close();
+
+        db.close();
     }
 
 
@@ -294,7 +314,7 @@ public class Homedashbord extends AppCompatActivity {
         int id = item.getItemId();
         if (id == R.id.action_profile) {
             // Handle profile icon click
-           // Toast.makeText(this, "Profile clicked", Toast.LENGTH_SHORT).show();
+            // Toast.makeText(this, "Profile clicked", Toast.LENGTH_SHORT).show();
 
             // Optional: Navigate to Profile Activity
             //startActivity(new Intent(Homedashbord.this, ProfileActivity.class));

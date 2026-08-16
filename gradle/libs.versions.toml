@@ -19,12 +19,15 @@ circleindicator = "2.1.6"
 retrofit = "2.9.0"
 okhttp = "4.12.0"
 core = "1.17.0"
-dexter = "6.2.3"       # latest Dexter version
+dexter = "6.2.3"
+# latest Dexter version
+cardview = "1.0.0"
 
 
 
 
 [libraries]
+cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }
 dexter = { group = "com.karumi", name = "dexter", version.ref = "dexter" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }

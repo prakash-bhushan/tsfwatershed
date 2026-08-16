@@ -91,6 +91,7 @@ public class Userlogin extends AppCompatActivity {
 
                     Response response = client.newCall(request).execute();
 
+                    assert response.body() != null;
                     String responseData = response.body().string();
 
                     runOnUiThread(() -> {
@@ -144,7 +145,7 @@ public class Userlogin extends AppCompatActivity {
     }
 
     private void saveLoginData(String token, String name, String email, int userId, String mobile,int unit_id,int state_id,int role_id) {
-        SharedPreferences sharedPreferences = getSharedPreferences("UserLoginData", MODE_PRIVATE);
+      SharedPreferences sharedPreferences = getSharedPreferences("UserLoginData", MODE_PRIVATE);
         SharedPreferences.Editor editor = sharedPreferences.edit();
         editor.putBoolean("isLoggedIn", true);
         editor.putString("token", token);

@@ -17,8 +17,7 @@
 
     <application
         android:allowBackup="false"
-        android:dataExtractionRules="@xml/data_extraction_rules"
-        android:fullBackupContent="@xml/backup_rules"
+        android:fullBackupOnly="false"
         android:icon="@drawable/logo"
         android:label="@string/app_name"
         android:networkSecurityConfig="@xml/network_security_config"
@@ -27,6 +26,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Tsfwatershed"
         tools:targetApi="31">
+        <activity
+            android:name=".Whs.activity_whs_dashboard"
+            android:exported="false" />
         <activity
             android:name=".prelabel.Prelablehome"
             android:exported="false" />
